@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#081230">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Independent educational website about ISRO: technologies, missions, rockets, satellites, scientists, a 3D solar system, timeline and quiz. Not affiliated with ISRO.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='13' fill='%23ff9933'/%3E%3Crect y='13' width='40' height='14' fill='%23fff'/%3E%3Crect y='27' width='40' height='13' fill='%23138808'/%3E%3Ccircle cx='20' cy='20' r='5' fill='none' stroke='%23000080' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<title>ISRO Explorer – Info Insight</title>
+<meta name="claude:search" content="ISRO Explorer is an independent educational website about India's space agency. It covers ISRO technologies, missions, Chandrayaan, Mangalyaan, rockets, satellites, scientists, a timeline and a quiz. Clean white design with saffron, green and navy tricolour accents, like a modern portfolio site.">
+<style>
+:root{--bg:#fff;--bg2:#f5f6f8;--ink:#0b1f4d;--mut:#586178;--o:#ff9933;--g:#138808;--card:#fff;--line:#e6e9f0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#081230;--bg2:#0d1a3e;--ink:#f1f4fb;--mut:#a7b0c8;--card:#12214b;--line:#23346a}}
+:root[data-theme="dark"]{--bg:#081230;--bg2:#0d1a3e;--ink:#f1f4fb;--mut:#a7b0c8;--card:#12214b;--line:#23346a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;line-height:1.55}
+.w{max-width:1160px;margin:auto;padding:0 20px}section{padding:68px 0}.alt{background:var(--bg2)}
+.ey{color:var(--o);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+h2{font-size:clamp(26px,4vw,38px);margin:6px 0 10px;letter-spacing:-.02em}p.lead{color:var(--mut);max-width:700px;margin:0 0 26px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:3px solid transparent;border-image:linear-gradient(90deg,#ff9933 33%,#fff 33% 66%,#138808 66%) 1}
+nav .w{display:flex;align-items:center;gap:12px;height:62px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;color:var(--ink);line-height:1.1;flex:none}.logo small{display:block;font-weight:600;color:var(--mut);font-size:11px;letter-spacing:.1em}
+.links{display:flex;gap:14px;margin-left:auto;overflow-x:auto;scrollbar-width:none}.links a{color:var(--ink);text-decoration:none;font-size:13px;font-weight:600;white-space:nowrap}.links a:hover{color:var(--o)}
+.btn{display:inline-block;background:var(--o);color:#0b1f4d;border:0;border-radius:99px;padding:12px 22px;font-weight:800;font-size:14px;cursor:pointer;text-decoration:none;font-family:inherit}
+.btn.o{background:transparent;color:inherit;border:1px solid #ffffff66}.btn.l{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.ib{background:none;border:1px solid var(--line);color:var(--ink);border-radius:50%;width:38px;height:38px;cursor:pointer;font-size:16px;flex:none}
+#burger{display:none}
+@media(max-width:1180px){.links{display:none;position:absolute;top:62px;left:0;right:0;background:var(--bg);flex-direction:column;padding:14px 20px;border-bottom:1px solid var(--line);max-height:75vh;overflow:auto}.links.open{display:flex}.links a{font-size:15px}#burger{display:block;margin-left:auto}}
+.hero{padding:24px 0 36px}.hc{position:relative;overflow:hidden;border-radius:32px;background:radial-gradient(circle at 80% 25%,#1d3a8a,#081230 62%);color:#fff;padding:clamp(30px,6vw,76px);min-height:500px;display:flex;flex-direction:column;justify-content:center}
+.hc h1{font-size:clamp(34px,6vw,62px);line-height:1.05;margin:10px 0;letter-spacing:-.03em;max-width:620px}.hc h1 b{color:var(--o)}.hc p{max-width:540px;color:#c9d2ea}
+.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.orb{position:absolute;right:-60px;top:50%;width:420px;height:420px;margin-top:-210px;border:1px dashed #ffffff40;border-radius:50%;animation:sp 40s linear infinite}.orb:after{content:"";position:absolute;top:30px;left:30px;width:14px;height:14px;border-radius:50%;background:var(--o);box-shadow:0 0 14px var(--o)}.orb.b{width:300px;height:300px;margin-top:-150px;right:0;animation-duration:25s;animation-direction:reverse}.orb.b:after{background:#4bd34b;box-shadow:0 0 14px #4bd34b}
+.rk{position:absolute;right:18%;top:50%;width:70px;margin-top:-130px;transform:rotate(25deg);animation:fl 5s ease-in-out infinite}
+.st{position:absolute;inset:0}.st i{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;animation:tw 3s infinite}
+@keyframes tw{50%{opacity:.15}}@keyframes fl{50%{margin-top:-145px}}@keyframes sp{to{transform:rotate(360deg)}}
+@media(max-width:700px){.rk{right:8%;opacity:.5}.orb{right:-200px}}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;cursor:pointer;text-align:left;color:var(--ink);font:inherit;transition:.25s;padding:0}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px #0b1f4d1c}
+.card .im{height:104px;display:grid;place-items:center;font-size:44px}.card .bd{padding:12px 16px 16px}.card h3{margin:6px 0 4px;font-size:17px}.card p{margin:0;color:var(--mut);font-size:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}.box h3{margin:0 0 6px}.box p{margin:0;color:var(--mut);font-size:14px}
+.tag{display:inline-block;font-size:11px;font-weight:800;border-radius:99px;padding:3px 10px;background:#0b1f4d;color:#fff;margin-right:4px}
+.s0{background:var(--g)}.s1{background:var(--o);color:#0b1f4d}.s2{background:#3a56b5}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:800px){.two{grid-template-columns:1fr}}
+.sol{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;align-items:start}
+.selw{grid-column:1/-1;display:flex;align-items:center;gap:6px;min-width:0}
+.ss{position:relative;display:flex;gap:4px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px calc(50% - 44px);flex:1;min-width:0;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+.ss::-webkit-scrollbar{display:none}
+.pl{flex:0 0 88px;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;gap:2px;padding:2px 0 8px;opacity:.65;transition:opacity .25s,color .25s;color:var(--mut)}
+.pl canvas{width:80px;height:80px;transition:transform .3s,filter .3s}
+.pl:after{content:"";width:6px;height:6px;border-radius:50%;background:var(--o);transform:scale(0);transition:transform .25s}
+.pl.on{opacity:1;color:var(--ink)}.pl.on canvas{transform:scale(1.14);filter:drop-shadow(0 0 8px var(--o))}.pl.on:after{transform:scale(1)}
+.pvw{width:100%;max-width:440px;margin:auto;aspect-ratio:1;border-radius:24px;padding:10px;overflow:hidden;display:grid;place-items:center;background:radial-gradient(1.5px 1.5px at 20% 30%,#fffb,transparent),radial-gradient(1px 1px at 72% 18%,#fff9,transparent),radial-gradient(1.5px 1.5px at 86% 72%,#fff9,transparent),radial-gradient(1px 1px at 30% 82%,#fff8,transparent),radial-gradient(1px 1px at 56% 55%,#fff7,transparent),radial-gradient(1px 1px at 8% 66%,#fff7,transparent),radial-gradient(ellipse at 50% 40%,#10204f,#050a1c 70%)}
+#pv3{width:100%;aspect-ratio:1;display:grid;place-items:center}#pv3 canvas{display:block;max-width:100%}
+.pdt{min-width:0}.pdt h3.pn{font-size:30px;margin:2px 0 4px}.pdt .pd{color:var(--mut);margin:0 0 14px}
+.st6{display:grid;grid-template-columns:1fr 1fr;gap:10px}.sx{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:10px 12px;min-width:0}.sx small{display:block;color:var(--o);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.sx b{display:block;margin-top:2px;font-size:14px;line-height:1.35;word-break:break-word}
+.pdt h4{margin:16px 0 4px;color:var(--o);font-size:12px;letter-spacing:.1em;text-transform:uppercase}.pdt ul{margin:0;padding-left:18px;color:var(--mut)}.pdt li{margin:3px 0}
+@keyframes fx{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.fx{animation:fx .45s ease}
+@media(max-width:800px){.sol{grid-template-columns:1fr}.pdt h3.pn{font-size:26px}}
+html,body{max-width:100%;overflow-x:clip}
+.ib{display:inline-grid;place-items:center}
+.pl{border:0;background:none;cursor:pointer;text-align:center;font-size:12px;font-weight:600}
+.card .im{height:auto;aspect-ratio:16/9;position:relative;display:block;background:#081230;overflow:hidden;font-size:0}
+.card .im canvas,.card .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+.card:hover .im canvas,.card:hover .im img{transform:scale(1.06)}
+.ib2{position:absolute;left:10px;bottom:10px;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#081230aa;border-radius:99px;padding:3px 9px;z-index:1}
+.nm{display:inline-block;font-weight:800;font-size:13px;letter-spacing:.14em;color:var(--o);border-bottom:2px solid var(--o);padding-bottom:2px;margin-bottom:4px}
+.dcard{padding:0;overflow:hidden;cursor:default}
+.dcard .nm{margin:14px 18px 0}
+.dcard h3{padding:0 18px}
+.dcard p{padding:0 18px 18px}
+.plx{flex:0 0 auto;border:0;background:none;cursor:pointer;color:var(--ink);text-align:center;font-size:12px;font-weight:600}.pl i{display:block;border-radius:50%;margin:0 auto 6px;transition:.2s}.pl:hover i,.pl.on i{transform:scale(1.12);box-shadow:0 0 0 3px var(--o)}
+.tl{display:flex;overflow-x:auto;padding:10px 0 16px;border-top:3px solid var(--line);margin-top:20px}
+.tl button{flex:0 0 auto;background:none;border:0;cursor:pointer;color:var(--ink);font:inherit;padding:14px 14px 0;position:relative;font-weight:700}
+.tl button:before{content:"";position:absolute;top:-10px;left:14px;width:15px;height:15px;border-radius:50%;background:var(--line)}.tl button.on:before{background:var(--o)}
+.fl{perspective:800px;height:150px;cursor:pointer;border:0;background:none;padding:0;font:inherit}.fl div{position:relative;width:100%;height:100%;transition:.6s;transform-style:preserve-3d}.fl.f div{transform:rotateY(180deg)}
+.fl span{position:absolute;inset:0;backface-visibility:hidden;border-radius:20px;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-weight:700}
+.fl .a{background:var(--card);border:1px solid var(--line);color:var(--ink)}.fl .b{background:var(--g);color:#fff;transform:rotateY(180deg);font-weight:500;font-size:14px}
+.av{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:20px;color:#fff;background:linear-gradient(135deg,var(--o),#0b1f4d 70%,var(--g))}
+.qo{display:block;width:100%;text-align:left;margin:8px 0;padding:12px 16px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}.qo.ok{background:var(--g);color:#fff}.qo.no{background:#c62828;color:#fff}
+.cta{background:#081230;color:#fff;border-radius:24px;padding:34px;display:flex;gap:20px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin-top:36px}
+footer{border-top:1px solid var(--line);padding:34px 0;font-size:14px;color:var(--mut)}footer a{color:var(--ink);margin-right:14px;text-decoration:none;font-weight:600;display:inline-block}
+#modal,#srch{position:fixed;inset:0;background:#081230bb;display:none;z-index:50;align-items:center;justify-content:center;padding:16px}
+#modal.on,#srch.on{display:flex}.mb{background:var(--bg);color:var(--ink);border-radius:24px;max-width:620px;width:100%;max-height:88vh;overflow:auto;padding:26px}
+.mb h4{margin:14px 0 2px;color:var(--o);font-size:12px;letter-spacing:.1em;text-transform:uppercase}.mb p{margin:0}
+#sq{width:100%;padding:14px;border-radius:14px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font-size:16px}
+#sr button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);color:var(--ink);padding:10px 4px;font:inherit;cursor:pointer}
+.note{font-size:13px;color:var(--mut)}.note a{color:var(--ink)}
+
+/* ===== Responsive + performance layer ===== */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img,canvas,svg{max-width:100%}
+.ib{width:44px;height:44px;flex:0 0 auto}.btn{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--o);outline-offset:2px}
+.mb{max-height:88vh;max-height:88dvh;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.tl,.ss{-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+@media(min-width:1400px){.w{max-width:1280px}.grid{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}}
+@media(max-width:1024px){section{padding:60px 0}.links{gap:12px}.links a{font-size:13px}}
+@media(max-width:900px){.links{max-height:calc(100vh - 64px);max-height:calc(100dvh - 64px);overflow:auto}.links a{padding:12px 0;font-size:16px}}
+@media(max-width:760px){.sol{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+.w{padding:0 16px}section{padding:44px 0}.hero{padding:14px 0 28px}
+.hc{border-radius:24px;min-height:0;padding:28px 22px 48px}.earth{width:230px;height:230px;right:-60px;bottom:-80px}.red{width:110px;height:210px;right:6%;top:-50px}
+.grid{grid-template-columns:minmax(0,1fr);gap:14px}.stats{grid-template-columns:repeat(2,1fr)}
+.cta{padding:24px;border-radius:20px}.cta .btn{width:100%}.hc .row .btn{flex:1 1 100%}
+.mb{padding:20px;border-radius:20px}#srch{align-items:flex-start;padding-top:12px}
+footer a{display:inline-block;padding:6px 0}}
+@media(min-width:601px) and (max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<nav><div class="w">
+<a class="logo" href="#home"><svg width="38" height="38" viewBox="0 0 40 40"><ellipse cx="20" cy="20" rx="18" ry="7" fill="none" stroke="#138808" stroke-width="2.4" transform="rotate(-30 20 20)"/><path d="M20 5c5 5 6 13 4 22h-8c-2-9-1-17 4-22z" fill="#ff9933"/><circle cx="20" cy="15" r="2.4" fill="#fff"/><path d="M16 27l-4 5 5-1zM24 27l4 5-5-1z" fill="#0b1f4d"/></svg><span>ISRO Explorer<small>INFO INSIGHT</small></span></a>
+<div class="links" id="links"><a href="#home">Home</a><a href="#about">About</a><a href="#inventions">Inventions</a><a href="#missions">Missions</a><a href="#chandrayaan">Chandrayaan</a><a href="#mangalyaan">Mangalyaan</a><a href="#solar">Solar System</a><a href="#rockets">Rockets</a><a href="#satellites">Satellites</a><a href="#history">Timeline</a><a href="#scientists">Scientists</a><a href="#news">News</a><a href="#facts">Facts</a><a href="#quiz">Quiz</a></div>
+<button class="ib" id="sb" aria-label="Search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button><button class="ib" id="th" aria-label="Theme">◐</button><button class="ib" id="burger" aria-label="Menu">☰</button>
+</div></nav>
+
+<header id="home" class="hero"><div class="w"><div class="hc"><div class="st" id="stars"></div><div class="orb"></div><div class="orb b"></div>
+<svg class="rk" viewBox="0 0 70 200"><path d="M35 0c18 18 22 60 16 120H19C13 60 17 18 35 0z" fill="#fff"/><path d="M35 0c10 12 15 30 16 48H19c1-18 6-36 16-48z" fill="#ff9933"/><circle cx="35" cy="70" r="8" fill="#0b1f4d"/><path d="M19 100l-16 40 16-6zM51 100l16 40-16-6z" fill="#138808"/><path d="M27 124h16l-8 70z" fill="#ff9933" opacity=".85"/></svg>
+<div style="position:relative"><span class="ey">Independent educational project</span>
+<h1>India's Journey <b>Beyond Earth</b></h1>
+<p>Discover India's incredible space journey, groundbreaking missions, advanced technologies, satellites, rockets, and scientific achievements.</p>
+<p style="font-size:14px">ISRO, the Indian Space Research Organisation, builds rockets and satellites that serve communication, weather, mapping and science, from Aryabhata in 1975 to Chandrayaan-3's Moon landing in 2023.</p>
+<div class="row"><a class="btn" href="#about">Explore ISRO →</a><a class="btn o" href="#missions">Discover Space Missions</a></div></div></div></div></header>
+
+<section id="about" class="alt"><div class="w"><span class="ey">About ISRO</span><h2>What is ISRO?</h2><p class="lead">India's national space agency, working under the Department of Space.</p><div class="grid" id="aboutg"></div>
+<p class="note" style="margin-top:14px">Source: <a href="https://www.isro.gov.in/" target="_blank" rel="noopener">isro.gov.in</a></p></div></section>
+
+<section id="inventions"><div class="w"><span class="ey">Most important</span><h2>ISRO Technologies &amp; Systems</h2><p class="lead">Each card is labelled by type, and says who developed it.</p>
+<p class="note">Types: <span class="tag">Launch vehicle</span><span class="tag">Engine technology</span><span class="tag">Satellite system</span><span class="tag">Research technology</span><span class="tag">Application</span></p><div class="grid" id="invg"></div>
+<p class="note" style="margin-top:14px">Sources: <a href="https://www.isro.gov.in/" target="_blank" rel="noopener">isro.gov.in</a> · <a href="https://www.vssc.gov.in/" target="_blank" rel="noopener">vssc.gov.in</a> · <a href="https://www.nrsc.gov.in/" target="_blank" rel="noopener">nrsc.gov.in</a></p></div></section>
+
+<section id="missions" class="alt"><div class="w"><span class="ey">Missions</span><h2>Famous ISRO Missions</h2>
+<p class="lead">Status can change. Confirm the latest at isro.gov.in.</p><p class="note"><span class="tag s0">Completed</span><span class="tag s1">Ongoing</span><span class="tag s2">Planned</span></p><div class="grid" id="misg"></div></div></section>
+
+<section id="chandrayaan"><div class="w"><span class="ey">Special</span><h2>Chandrayaan: India's Moon Missions</h2>
+<p class="lead">Chandrayaan-3's Vikram lander and Pragyan rover made India the fourth country to soft-land on the Moon, near the south polar region.</p>
+<div class="tl" id="ctl"></div><div class="box" id="cti"></div>
+<div class="grid" style="margin-top:16px"><div class="box"><h3>Vikram Lander</h3><p>Named for Vikram Sarabhai. It carried Pragyan and instruments to study the lunar surface.</p></div><div class="box"><h3>Pragyan Rover</h3><p>A small six-wheeled rover. Its spectrometer detected sulphur and other elements in the soil.</p></div><div class="box"><h3>Lunar discoveries</h3><p>Chandrayaan-1 helped confirm water molecules on the Moon. Chandrayaan-3 measured soil composition and temperature near the south pole.</p></div><div class="box"><h3>What's next</h3><p>Announced plans include Chandrayaan-4 (sample return) and a joint mission with Japan. Dates may change, so check ISRO.</p></div></div></div></section>
+
+<section id="mangalyaan" class="alt"><div class="w"><span class="ey">Mars</span><h2>Mangalyaan: India's Mars Orbiter Mission</h2><div class="grid" id="mom"></div></div></section>
+
+<section id="solar"><div class="w"><span class="ey">Solar System</span><h2>Explore the Solar System</h2><p class="lead">Tap any world.</p><div class="sol"><div class="selw"><button class="ib" id="sp" aria-label="Previous">‹</button><div class="ss" id="ss"></div><button class="ib" id="sn" aria-label="Next">›</button></div><div class="pvw"><div id="pv3"></div></div><div class="pdt" id="pdt"></div></div>
+<p class="note" style="margin-top:12px">Figures are rounded. Surfaces are computer-generated 3D illustrations, not photographs. See <a href="https://science.nasa.gov/solar-system/" target="_blank" rel="noopener">science.nasa.gov</a> for details.</p></div></section>
+
+<section id="rockets" class="alt"><div class="w"><span class="ey">Launch vehicles</span><h2>ISRO Rockets</h2><div class="grid" id="rocg"></div></div></section>
+
+<section id="satellites"><div class="w"><span class="ey">Satellites</span><h2>India's Satellites</h2><div class="grid" id="satg"></div><h3 style="margin:30px 0 12px">How satellites help</h3><div class="grid" id="appg"></div></div></section>
+
+<section id="history" class="alt"><div class="w"><span class="ey">History</span><h2>ISRO Timeline, 1962 to today</h2><div class="tl" id="tl"></div><div class="box" id="tli"></div></div></section>
+
+<section id="scientists"><div class="w"><span class="ey">People</span><h2>India's Space Scientists</h2><div class="grid" id="scig"></div></div></section>
+
+<section id="news" class="alt"><div class="w"><span class="ey">Latest news</span><h2>Official ISRO Sources</h2><p class="lead">No invented headlines. For dated announcements on launches, Gaganyaan and Chandrayaan, use the official sites below.</p><div class="grid" id="newsg"></div></div></section>
+
+<section id="facts"><div class="w"><span class="ey">Did you know?</span><h2>Amazing Space Facts</h2><p class="lead">Tap a card to flip it.</p><div class="grid" id="factg"></div></div></section>
+
+<section id="quiz" class="alt"><div class="w"><span class="ey">Learn</span><h2>ISRO Knowledge Quiz</h2><div class="box" id="qz" style="max-width:640px"></div></div></section>
+
+<footer id="contact"><div class="w"><b style="color:var(--ink)">ISRO Explorer – Info Insight</b><p style="margin:10px 0"><a href="#home">Home</a><a href="#about">About ISRO</a><a href="#inventions">Inventions</a><a href="#missions">Space Missions</a><a href="#chandrayaan">Chandrayaan</a><a href="#mangalyaan">Mangalyaan</a><a href="#rockets">Rockets</a><a href="#satellites">Satellites</a><a href="#scientists">Scientists</a><a href="#facts">Space Facts</a><a href="#quiz">Quiz</a><a href="#contact">Contact</a></p>
+<p>Contact: add your exhibition contact details here.</p>
+<p><b>This is an independent educational project created for learning and informational purposes. It is not an official ISRO website and is not affiliated with or endorsed by ISRO.</b></p></div></footer>
+
+<div id="modal"><div class="mb" id="mb"></div></div>
+<div id="srch"><div class="mb"><input id="sq" placeholder="Search technologies, missions, rockets, planets…"><div id="sr"></div></div></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const $=s=>document.querySelector(s),h=(a,f)=>a.map(f).join("");
+const G=["#ffe2c2,#ff9933","#cfe0ff,#2f55c8","#d1f0cd,#138808","#e5e0ff,#4a3fb5"],G0=i=>`linear-gradient(135deg,${G[i%4].split(",")[0]},${G[i%4].split(",")[1]})`;
+const SN=["Completed","Ongoing","Planned"];
+const INL=["What it is","Developed by","How it works","How it helps India","Real-world uses","Why it matters"];
+const INV=[
+["PSLV","🚀","Launch vehicle","India's reliable workhorse rocket, first launched in 1993.","ISRO (VSSC)","Four stages alternating solid and liquid fuel carry satellites to polar and other orbits.","Launches Earth-observation and science satellites at low cost.","Chandrayaan-1, Mangalyaan, Aditya-L1 and 104 satellites in one launch (2017).","Made India a trusted commercial launch provider."],
+["GSLV","🛰️","Launch vehicle","A rocket for heavier satellites to geosynchronous orbit, first flown in 2001.","ISRO. Early flights used Russian cryogenic stages.","Solid, liquid and cryogenic stages reach about 36,000 km up.","Places communication and navigation satellites.","GSAT and NavIC satellites, NISAR.","Gave India independent access to high orbits."],
+["LVM3","🏗️","Launch vehicle","India's heavy-lift rocket (earlier called GSLV Mk III).","ISRO (VSSC, LPSC)","Two solid boosters, a liquid core and a cryogenic upper stage.","Lifts about 4 tonnes to GTO and 8 tonnes to low Earth orbit.","Chandrayaan-3, commercial OneWeb satellites, Gaganyaan's planned rocket.","The base for crewed flight plans."],
+["Cryogenic Engine","🔥","Engine technology","Rocket engines that burn super-cold liquid hydrogen and oxygen.","ISRO (LPSC). Early stages were bought from Russia.","Fuels at about −253 °C and −183 °C burn very efficiently.","Boosts payload capacity of GSLV and LVM3.","Indigenous CE-7.5 (GSLV Mk II) and CE-20 (LVM3).","A hard technology that few countries master."],
+["NavIC","🧭","Satellite system","India's regional navigation system (IRNSS).","ISRO","A constellation of satellites sends timing signals to receivers.","Gives position data over India and about 1,500 km around it.","Vehicle tracking, fishermen safety alerts, timing services.","Reduces dependence on foreign systems."],
+["IRS Satellites","🌍","Satellite system","India's Earth-observation satellite family, begun with IRS-1A in 1988.","ISRO (URSC; images from NRSC)","Cameras capture the ground in many wavelengths.","Maps crops, water, forests and cities.","Cartosat, Resourcesat, Oceansat.","Data for planning and resource management."],
+["INSAT","📡","Satellite system","A multi-purpose series for telecom, TV and weather since the early 1980s.","ISRO (with early satellites built abroad)","Transponders relay signals; weather cameras image clouds.","Links remote regions and supports forecasts.","TV, radio, telephony, cyclone tracking.","One of the world's largest regional satellite systems."],
+["SpaDeX","🔗","Research technology","A demonstration of docking two satellites in orbit, launched 30 December 2024.","ISRO","Two small satellites meet and lock together on their own.","Needed for space stations and Moon sample return.","Docked on 16 January 2025, making India the fourth country to do so.","Key step toward a space station."],
+["Reusable Launch Vehicle","♻️","Research technology","A winged vehicle tested to return and land after launch.","ISRO","A winged body glides to a runway landing.","Aims to cut launch costs.","Landing experiments in 2023 and 2024.","Still experimental, not yet operational."],
+["Disaster Management","🌊","Application","Using satellite images and communication to respond to floods, cyclones and fires.","ISRO and NRSC","Satellites map hazards before and after events.","Supports warnings and relief planning.","Flood mapping, cyclone tracking, forest fire alerts.","Saves lives and property."],
+["Space Weather Monitoring","⛅","Application","Satellites that watch clouds and storms.","ISRO (INSAT-3D series)","Imagers and sounders measure clouds, temperature and moisture.","Improves forecasts and cyclone warnings.","Daily weather forecasting, rainfall estimates.","Weather affects farming and safety."],
+["Telemedicine","🩺","Application","Doctors consulting patients far away via satellite links.","ISRO with hospitals; pilot began around 2001","Satellite communication carries video and medical data.","Brings specialists to remote villages.","Remote consultations, rural health camps.","Healthcare reaches places without roads."]];
+const ML=["Objectives","Achievements","Discoveries and results"];
+const MIS=[
+["Aryabhata","🛰️","19 Apr 1975",0,"India's first satellite, to study X-ray astronomy, the Sun and the upper atmosphere.","Built by ISRO and launched on a Soviet rocket.","Operated for a short time; the first step in Indian satellite building."],
+["Rohini","📡","1980",0,"Test the SLV-3 rocket's ability to orbit a satellite.","Rohini RS-1 reached orbit on SLV-3, India's first launch vehicle, on 18 July 1980.","Proved India could orbit satellites on its own rocket."],
+["Chandrayaan-1","🌕","22 Oct 2008",0,"Map the Moon and study its minerals.","India's first Moon mission; its probe reached the surface.","Helped confirm water molecules on the Moon; contact lost in 2009."],
+["Chandrayaan-2","🌖","22 Jul 2019",0,"Orbiter, lander and rover.","The orbiter continues to study the Moon.","Lander Vikram lost contact in the final descent; lessons shaped Chandrayaan-3."],
+["Chandrayaan-3","🌙","14 Jul 2023",0,"Land softly near the lunar south pole and run experiments.","Landed 23 August 2023; India became the fourth country to soft-land.","Rover Pragyan detected sulphur and other elements; temperature profile measured."],
+["Mangalyaan (MOM)","🔴","5 Nov 2013",0,"Reach Mars orbit and test deep-space technology.","Entered Mars orbit on 24 Sept 2014 on its first try.","Imaged Mars and its moons; contact was lost in 2022."],
+["Aditya-L1","☀️","2 Sep 2023",1,"Study the Sun from the L1 point.","Reached its halo orbit around L1 on 6 January 2024.","Observes the corona and solar wind."],
+["AstroSat","🔭","28 Sep 2015",1,"India's first dedicated space observatory.","Observes in X-ray, ultraviolet and visible light.","Studies black holes, neutron stars and distant galaxies."],
+["Gaganyaan","🧑‍🚀","Planned",2,"Send Indian astronauts to low Earth orbit and bring them home.","Uncrewed test flights and crew-safety tests are in progress.","Dates may change, so confirm on isro.gov.in."],
+["SpaDeX","🔗","30 Dec 2024",0,"Demonstrate in-orbit docking.","Docking achieved on 16 January 2025.","Proved key rendezvous and docking technology."],
+["XPoSat","✨","1 Jan 2024",1,"India's first X-ray polarimetry mission.","Studies bright X-ray sources like black holes.","Measures polarisation to understand how they emit X-rays."],
+["NISAR","🌐","30 Jul 2025",1,"A NASA-ISRO radar satellite to map Earth's changing surface.","Joint mission; launched on GSLV.","Tracks ice, forests, land movement and disasters."]];
+const MOM=[["What is it?","India's first Mars mission, launched on PSLV on 5 November 2013."],["Why launch it?","To test deep-space navigation and communication and study Mars."],["Objectives","Study Mars's surface, atmosphere and minerals, including methane."],["Achievements","Entered Mars orbit on 24 September 2014, the first Asian country to do so, and the first in the world on its first try."],["Observations","Colour images of Mars, its moons Phobos and Deimos, and atmosphere data."],["Why it matters","A low-cost mission that showed India's skill in interplanetary travel."]];
+const CT=[["2008","Chandrayaan-1","Launched 22 Oct 2008. Orbited the Moon and its probe reached the surface; helped confirm water molecules."],["2019","Chandrayaan-2","Launched 22 Jul 2019. The orbiter works; Vikram lost contact during descent on 6 Sep 2019."],["2023","Chandrayaan-3","Launched 14 Jul 2023. Landed 23 Aug 2023 near the south polar region, a first for India."],["Future","Next steps","Chandrayaan-4 (sample return) and a joint lunar mission with Japan are announced. Check ISRO for dates."]];
+const PL=[
+["Mercury","#9a9a9a",24,"57.9 million km from Sun","4,879 km","−180 to 430 °C","Almost none","Smallest planet.","Mariner 10, MESSENGER, BepiColombo"],
+["Venus","#e0b25a",36,"108.2 million km from Sun","12,104 km","About 465 °C","Thick carbon dioxide","Its day is longer than its year.","Magellan, Venus Express, Akatsuki; ISRO has proposed a Venus orbiter"],
+["Earth","#2f7fe0",38,"149.6 million km from Sun","12,742 km","About 15 °C average","Nitrogen and oxygen","The only known planet with life.","Studied by thousands of satellites"],
+["Mars","#c8553d",30,"227.9 million km from Sun","6,779 km","About −60 °C average","Thin carbon dioxide","Has the tallest known volcano.","Mangalyaan, Curiosity, Perseverance"],
+["Jupiter","#d9a77c",78,"778.5 million km from Sun","139,820 km","About −110 °C (cloud tops)","Hydrogen and helium","Largest planet.","Galileo, Juno"],
+["Saturn","#e8cf8f",68,"1.43 billion km from Sun","116,460 km","About −140 °C (cloud tops)","Hydrogen and helium","Famous bright rings.","Cassini"],
+["Uranus","#8fd6df",50,"2.87 billion km from Sun","50,724 km","About −195 °C","Hydrogen, helium, methane","Spins on its side.","Voyager 2"],
+["Neptune","#3f5fd6",48,"4.5 billion km from Sun","49,244 km","About −200 °C","Hydrogen, helium, methane","Very windy.","Voyager 2"],
+["Sun","#ffb52e",60,"Centre of the system","1.39 million km","About 5,500 °C surface","Hot corona","Holds most of the system's mass.","Aditya-L1"],
+["Moon","#bdbdbd",28,"384,400 km from Earth","3,474 km","−173 to 127 °C","Very thin exosphere","Same side always faces Earth.","Chandrayaan-1, 2, 3"],
+["Asteroids","#8a7560",22,"Mostly between Mars and Jupiter","Pebbles to hundreds of km","Varies","None","Rocky leftovers from planet formation.","OSIRIS-REx, Hayabusa2 (other agencies)"],
+["Comets","#a8d8ff",22,"Orbit far from the Sun","A few km nucleus","Very cold","Gas tail near the Sun","Icy bodies that grow tails.","Rosetta (ESA)"],
+["Dwarf planets","#c9b8a8",24,"Pluto at about 5.9 billion km","Pluto: about 2,377 km","Very cold","Thin or none","Pluto, Ceres and Eris are examples.","New Horizons, Dawn"]];
+const ROC=[
+["SLV-3","🚀","1979–1983","India's first launch vehicle.","Four solid stages; about 40 kg to low orbit.","Orbited Rohini RS-1 on 18 July 1980."],
+["ASLV","🚀","1987–1994","Augmented version of SLV-3 with strap-on boosters.","About 150 kg to low orbit.","Tested technologies later used on PSLV; mixed results."],
+["PSLV","🚀","1993–now","Workhorse for many orbits.","Around 1.7 tonnes to Sun-synchronous orbit (varies by version).","Chandrayaan-1, Mangalyaan, Aditya-L1, 104 satellites in 2017."],
+["GSLV","🚀","2001–now","Heavier satellites to GTO.","Mk II uses an Indian cryogenic stage.","Launched GSAT and NISAR."],
+["LVM3","🏗️","2017–now","Heavy-lift launcher.","About 4 t to GTO, 8 t to LEO.","Chandrayaan-3; to launch Gaganyaan."],
+["SSLV","🚀","2022–now","Small launcher for small satellites on demand.","Around 500 kg to low orbit.","Successful flights in 2023 and 2024 after a first-flight setback."],
+["RLV","♻️","Tests 2016–now","Reusable winged vehicle.","A technology demonstrator.","Autonomous landing experiments in 2023 and 2024."]];
+const SAT=[["Aryabhata","🛰️","India's first satellite (1975)."],["INSAT series","📡","Telecom, broadcasting and weather."],["IRS series","🌍","Earth observation since 1988."],["Cartosat","🗺️","High-resolution mapping."],["Resourcesat","🌾","Crops, land and water."],["Oceansat","🌊","Ocean colour and winds."],["GSAT","📶","Communication satellites."],["NavIC","🧭","Regional navigation."],["Earth observation","🔭","Monitors land, ocean and atmosphere."]];
+const APP=[["Communication","📞","Links remote areas."],["Weather","⛅","Forecasts and cyclone warnings."],["Agriculture","🌾","Crop and drought monitoring."],["Navigation","🧭","Position and timing."],["Disaster management","🌊","Flood and fire mapping."],["Education","🎓","Classroom broadcasts (EDUSAT, launched 2004)."],["Environment","🌳","Forest and glacier tracking."],["National development","🏗️","Planning for roads, water and cities."]];
+const TL=[["1962","INCOSPAR","The Indian National Committee for Space Research was set up under Vikram Sarabhai."],["1963","First sounding rocket","A small rocket was launched from Thumba on 21 Nov 1963."],["1969","ISRO established","ISRO was founded on 15 August 1969."],["1975","Aryabhata","India's first satellite, launched 19 April 1975."],["1980","Rohini","SLV-3 placed Rohini RS-1 in orbit on 18 July 1980."],["1988","IRS-1A","India's first operational remote sensing satellite."],["1993","PSLV","The first PSLV flight took place in 1993."],["2008","Chandrayaan-1","Launched 22 Oct 2008."],["2013","Mars Orbiter Mission","Launched 5 Nov 2013; reached Mars on 24 Sep 2014."],["2015","AstroSat","India's first space observatory, 28 Sep 2015."],["2019","Chandrayaan-2","Launched 22 Jul 2019."],["2023","Moon landing and Aditya-L1","Chandrayaan-3 landed on 23 Aug; Aditya-L1 launched 2 Sep."],["2024","XPoSat and SpaDeX","XPoSat on 1 Jan; SpaDeX on 30 Dec."],["2025","SpaDeX docking and NISAR","Docking on 16 Jan; NISAR launched 30 Jul. Check ISRO for later milestones."]];
+const SCI=[["Dr. Vikram Sarabhai","VS","1919–1971","Founder of India's space programme; led INCOSPAR and championed space for development."],["Dr. A.P.J. Abdul Kalam","AK","1931–2015","Project director of SLV-3; later missile scientist and India's 11th President."],["Prof. Satish Dhawan","SD","1920–2002","ISRO chairman from 1972 to 1984; the Sriharikota launch centre is named for him."],["Dr. K. Sivan","KS","Chairman 2018–2022","Led ISRO during Chandrayaan-2 and Gaganyaan preparations."],["Dr. S. Somanath","SS","Chairman 2022–2025","Led ISRO during Chandrayaan-3, Aditya-L1 and XPoSat."],["Prof. U. R. Rao","UR","1932–2017","ISRO chairman 1984–1994; guided early satellites including Aryabhata."],["Dr. K. Kasturirangan","KK","1940–2025","ISRO chairman 1994–2003; oversaw PSLV successes and Chandrayaan-1 planning."],["Dr. V. Narayanan","VN","Chairman from 2025","Rocket propulsion expert who became ISRO chairman in January 2025."]];
+const ABOUT=[["Full form","Indian Space Research Organisation."],["Established","15 August 1969; INCOSPAR began in 1962."],["Founder","Dr. Vikram Sarabhai is called the father of India's space programme."],["Who was he?","A physicist who believed space science should solve everyday problems."],["Headquarters","Bengaluru, Karnataka."],["Objectives","Build launch vehicles and satellites and use space for national development."],["How it helps","Weather warnings, TV, maps, navigation, farming and disaster relief."],["Global role","Low-cost missions and launches for other countries and companies."]];
+const NEWS=[["ISRO official site","Press releases and mission updates","https://www.isro.gov.in/"],["VSSC","Launch vehicle centre","https://www.vssc.gov.in/"],["NRSC","Remote sensing data","https://www.nrsc.gov.in/"],["URSC","Satellite centre","https://www.ursc.gov.in/"],["IN-SPACe","Private space sector","https://www.inspace.gov.in/"],["NSIL","Commercial arm of ISRO","https://www.nsilindia.co.in/"]];
+const FACTS=[["Moon","Chandrayaan-3 landed near the lunar south pole region on 23 August 2023."],["Mars","Mangalyaan reached Mars orbit on its very first attempt."],["Rockets","PSLV launched 104 satellites in a single flight in 2017."],["Satellites","Aryabhata was named after the ancient Indian astronomer."],["The Sun","The Sun is about 109 times wider than Earth."],["Black holes","Not even light escapes one. AstroSat and XPoSat study X-rays near them."],["Galaxies","AstroSat observes distant galaxies in several wavelengths."],["Astronauts","Rakesh Sharma flew in 1984 on a Soviet mission, the first Indian in space."],["Exploration","Gaganyaan aims to send Indian astronauts to orbit."]];
+const Q=[["What does ISRO stand for?",["Indian Space Research Organisation","Indian Satellite Rocket Office","Interplanetary Science Research Org.","Indian Space Rocket Operations"],0],["Who is called the father of the Indian space programme?",["A.P.J. Abdul Kalam","Vikram Sarabhai","Satish Dhawan","Homi Bhabha"],1],["India's first satellite?",["Rohini","INSAT-1A","Aryabhata","IRS-1A"],2],["Which mission landed near the Moon's south polar region in 2023?",["Chandrayaan-1","Chandrayaan-2","Chandrayaan-3","Aditya-L1"],2],["Mangalyaan went to which planet?",["Venus","Mars","Jupiter","Mercury"],1],["Which rocket carried Chandrayaan-3?",["PSLV","SSLV","GSLV Mk I","LVM3"],3],["NavIC is India's…",["Weather satellite","Navigation system","Moon rover","Space telescope"],1],["Aditya-L1 studies…",["The Sun","Mars","Black holes","The Moon"],0]];
+const aboutH=(a,f)=>h(a,f);
+$("#aboutg").innerHTML=h(ABOUT,a=>`<div class="box"><h3>${a[0]}</h3><p>${a[1]}</p></div>`);
+const SCN={inv:["pslv","gslv","lvm3","cryo","navic","irs","insat","spadex","rlv","disaster","weather","tele"],mis:["arya","rohini","c1","c2","c3","mom","aditya","astrosat","gagan","spadex","xpo","nisar"],roc:["slv","aslv","pslv","gslv","lvm3","sslv","rlv"],sat:["arya","insat","irs","cartosat","resource","ocean","gsat","navic","eo"]};
+const ch=(k,i,e,tag,n,d)=>`<button class="card" data-k="${k}" data-i="${i}"><div class="im" role="img" aria-label="${n} illustration"><canvas class="ac" width="480" height="270" data-a="${SCN[k][i]}" data-n="${n}"></canvas><span class="ib2">Illustration</span></div><div class="bd">${tag}<h3>${n}</h3><p>${d}</p></div></button>`;
+$("#invg").innerHTML=h(INV,(a,i)=>ch("inv",i,a[1],`<span class="tag">${a[2]}</span>`,a[0],a[3]));
+$("#misg").innerHTML=h(MIS,(a,i)=>ch("mis",i,a[1],`<span class="tag s${a[3]}">${SN[a[3]]}</span><span class="tag">${a[2]}</span>`,a[0],a[4]));
+$("#rocg").innerHTML=h(ROC,(a,i)=>ch("roc",i,a[1],`<span class="tag">${a[2]}</span>`,a[0],a[3]));
+
+$("#satg").innerHTML=h(SAT,(a,i)=>`<div class="box card dcard"><div class="im" role="img" aria-label="${a[0]} illustration"><canvas class="ac" width="480" height="270" data-a="${SCN.sat[i]}" data-n="${a[0]}"></canvas><span class="ib2">Illustration</span></div><div class="nm">0${i+1}</div><h3>${a[0]}</h3><p>${a[2]}</p></div>`);$("#appg").innerHTML=h(APP,(a,i)=>`<div class="box"><div class="nm">0${i+1}</div><h3>${a[0]}</h3><p>${a[2]}</p></div>`);
+$("#mom").innerHTML=h(MOM,a=>`<div class="box"><h3>${a[0]}</h3><p>${a[1]}</p></div>`);
+$("#scig").innerHTML=h(SCI,(a,i)=>`<button class="card" data-k="sci" data-i="${i}" style="padding:18px"><div class="av">${a[1]}</div><h3 style="margin:10px 0 2px;font-size:17px">${a[0]}</h3><p style="margin:0;color:var(--mut);font-size:13px">${a[2]}</p></button>`);
+$("#newsg").innerHTML=h(NEWS,a=>`<a class="card" style="text-decoration:none;display:block" target="_blank" rel="noopener" href="${a[2]}"><div class="bd" style="padding:20px"><span class="tag s0">Official</span><h3>${a[0]}</h3><p>${a[1]} · ${a[2].replace("https://","").replace(/\/$/,"")} →</p></div></a>`);
+$("#factg").innerHTML=h(FACTS,a=>`<button class="fl"><div><span class="a">${a[0]}</span><span class="b">${a[1]}</span></div></button>`);
+document.querySelectorAll(".fl").forEach(b=>b.onclick=()=>b.classList.toggle("f"));
+/* ===== Solar System: procedural textures + Three.js viewer ===== */
+const EX=[
+["58.6 Earth days","88 Earth days",["Closest to the Sun, yet Venus is hotter.","Its surface is covered with craters, like the Moon."]],
+["243 Earth days (backwards)","225 Earth days",["Spins in the opposite direction to most planets.","Surface pressure is about 90 times Earth's."]],
+["23 h 56 min","365.25 days",["About 71% of the surface is water.","The only known world with life."]],
+["24 h 37 min","687 Earth days",["Olympus Mons is the tallest known volcano in the solar system.","Its red colour comes from iron-rich dust."]],
+["About 9 h 56 min","About 11.9 years",["The Great Red Spot is a storm wider than Earth.","It has dozens of known moons."]],
+["About 10 h 33 min","About 29.4 years",["Its rings are mostly water ice.","It is less dense than water."]],
+["About 17 h (backwards)","About 84 years",["Tilted about 98°, it orbits the Sun on its side.","It has faint rings."]],
+["About 16 h","About 165 years",["Winds can exceed 2,000 km/h.","It was predicted by calculation before it was seen."]],
+["About 25 days at the equator","About 230 million years around the galaxy",["It holds about 99.8% of the solar system's mass.","Its light takes about 8 minutes to reach Earth."]],
+["27.3 days (same face to Earth)","27.3 days around Earth",["It always shows us the same face.","Chandrayaan-3 landed near its south pole region in 2023."]],
+["Varies by asteroid","Typically 3 to 6 years in the main belt",["Most orbit between Mars and Jupiter.","Ceres, the largest object there, is a dwarf planet."]],
+["Varies","A few years to thousands of years",["A comet's tail points away from the Sun.","Nuclei are mixtures of ice, dust and rock."]],
+["Pluto: 6.4 Earth days","Pluto: about 248 years",["Pluto became a dwarf planet in 2006.","Ceres lies in the asteroid belt."]]];
+const KIND=[...Array(8).fill("Planet"),"Star","Moon","Asteroids","Comets","Dwarf planets"];
+const rnd=s=>()=>(s=(s*16807)%2147483647)/2147483647;
+const hs=(x,y)=>{const v=Math.sin(x*127.1+y*311.7)*43758.5453;return v-Math.floor(v)};
+function vn(x,y,pw){const xi=Math.floor(x),yi=Math.floor(y),fx=x-xi,fy=y-yi,sx=fx*fx*(3-2*fx),sy=fy*fy*(3-2*fy),x0=((xi%pw)+pw)%pw,x1=(((xi+1)%pw)+pw)%pw,a=hs(x0,yi),b=hs(x1,yi),c=hs(x0,yi+1),d=hs(x1,yi+1);return a+(b-a)*sx+(c-a)*sy+(a-b-c+d)*sx*sy}
+function fbm(u,v,o,b){let s=0,a=.5,t=0;for(let i=0;i<o;i++){const f=b*(1<<i);s+=a*vn(u*f,v*f*.5+i*37.7,f);t+=a;a/=2}return s/t}
+const mx=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t],sm=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
+const PX=[
+(u,v)=>{const n=fbm(u,v,6,6),m=fbm(u,v,3,3),t=60+n*120;return[t+m*12,t*.97+m*8,t*.92]},
+(u,v)=>{const w=fbm(u,v,4,3),n=fbm(u+w*.25,v*1.5+w*.2,5,4);return mx([196,150,80],[245,222,160],sm(.25,.75,n))},
+(u,v)=>{const lat=Math.abs(v-.5)*2,L=fbm(u,v,6,3);let c;if(L>.56){c=mx(mx([46,110,48],[96,140,60],fbm(u+.3,v,4,5)),[130,108,74],sm(.56,.7,L)*.8)}else c=mx([32,102,176],[8,36,100],sm(.56,.3,L));c=mx(c,[240,245,250],sm(.86,.93,lat));return mx(c,[255,255,255],sm(.5,.72,fbm(u,v*1.2+.5,6,4)*(1-lat*.3))*.85)},
+(u,v)=>{const n=fbm(u,v,6,5),b=fbm(u,v,3,2),lat=Math.abs(v-.5)*2;let c=mx([120,58,36],[205,120,72],n);c=mx(c,[70,40,32],sm(.55,.7,b)*.7);return mx(c,[240,235,230],sm(.93,.98,lat))},
+(u,v)=>{const w=fbm(u,v,4,4)*.18,b=Math.sin((v+w)*Math.PI*13)*.5+.5,t=fbm(u,v*4,5,6);let c=mx([236,214,182],[168,108,70],sm(.3,.7,b));c=mx(c,[120,80,56],sm(.6,.85,Math.sin((v+w)*Math.PI*5.5+1)*.5+.5)*.4);return mx(c,[255,240,220],(t-.5)*.5+.15)},
+(u,v)=>{const w=fbm(u,v,3,3)*.1,b=Math.sin((v+w)*Math.PI*18)*.5+.5;return mx([205,176,118],[236,216,160],sm(.2,.8,b)*.8+fbm(u,v*3,4,5)*.2)},
+(u,v)=>mx([150,214,222],[184,234,238],sm(.35,.65,fbm(u,v*2,4,3))*.6+(Math.sin(v*Math.PI*8)*.5+.5)*.15),
+(u,v)=>{const n=fbm(u,v,5,4),s=fbm(u+.2,v*3,6,6);return mx(mx([30,60,170],[60,100,220],n),[200,225,255],sm(.62,.8,s)*.55)},
+(u,v)=>{const n=fbm(u,v,6,10),m=fbm(u,v,3,4);return mx(mx([235,90,10],[255,215,70],n),[255,250,200],sm(.6,.8,n)*.7*m)},
+(u,v)=>{const n=fbm(u,v,6,6),m=fbm(u,v,3,3),t=95+n*110;return mx([t,t,t*.98],[55,56,60],sm(.52,.62,m)*.8)},
+(u,v)=>{const t=50+fbm(u,v,6,6)*100;return[t*1.05,t*.95,t*.82]},
+(u,v)=>{const t=25+fbm(u,v,6,8)*70,i=sm(.65,.8,fbm(u,v,4,9))*110;return[t+i,t*.95+i,t*.9+i]},
+(u,v)=>{const n=fbm(u,v,6,5);return mx(mx([120,88,66],[200,170,140],n),[130,92,70],sm(.5,.7,fbm(u,v,3,3))*.6)}];
+const cr=(n,s)=>(g,W,H)=>{const r=rnd(s);for(let i=0;i<n;i++){const x=r()*W,y=r()*H,q=2+r()*r()*20,k=g.createRadialGradient(x,y,0,x,y,q);k.addColorStop(0,"rgba(0,0,0,.35)");k.addColorStop(.7,"rgba(0,0,0,.12)");k.addColorStop(.9,"rgba(255,255,255,.22)");k.addColorStop(1,"rgba(255,255,255,0)");g.fillStyle=k;g.beginPath();g.arc(x,y,q,0,7);g.fill()}};
+const spt=(x,y,rx,ry,c1,c2)=>(g,W,H)=>{g.save();g.translate(x*W,y*H);g.scale(1,ry/rx);const k=g.createRadialGradient(0,0,0,0,0,rx);k.addColorStop(0,c1);k.addColorStop(1,c2);g.fillStyle=k;g.beginPath();g.arc(0,0,rx,0,7);g.fill();g.restore()};
+const POST={0:cr(160,1),3:cr(30,2),9:cr(220,3),10:cr(140,4),11:cr(40,5),4:spt(.38,.62,32,19,"rgba(190,76,48,.95)","rgba(215,150,110,0)"),7:spt(.6,.45,30,16,"rgba(10,20,90,.8)","rgba(10,20,90,0)"),12:spt(.38,.52,38,28,"rgba(245,232,218,.95)","rgba(245,232,218,0)"),8:(g,W,H)=>[[.2,.4],[.25,.43],[.7,.55],[.75,.5]].forEach(p=>spt(p[0],p[1],10,7,"rgba(60,20,0,.85)","rgba(120,40,0,0)")(g,W,H))};
+const TX={};
+function tex(k){if(TX[k])return TX[k];const W=512,H=256,c=document.createElement("canvas");c.width=W;c.height=H;const g=c.getContext("2d"),im=g.createImageData(W,H),d=im.data;for(let y=0;y<H;y++)for(let x=0;x<W;x++){const r=PX[k](x/W,y/H),o=(y*W+x)*4;d[o]=r[0];d[o+1]=r[1];d[o+2]=r[2];d[o+3]=255}g.putImageData(im,0,0);POST[k]&&POST[k](g,W,H);return TX[k]=c}
+const ATM={1:"240,217,160",2:"90,168,255",3:"224,138,96",4:"232,201,160",5:"230,210,154",6:"159,230,238",7:"93,134,255"};
+function draw(cv,k,fr,sx){const S=cv.width,g=cv.getContext("2d"),D=S*fr,R=D/2,c=S/2,t=tex(k),ring=k==5;g.clearRect(0,0,S,S);
+const rr=b=>{g.save();g.translate(c,c);g.rotate(-.3);g.beginPath();g.ellipse(0,0,R*1.5,R*.42,0,b?Math.PI:0,b?2*Math.PI:Math.PI);g.strokeStyle="rgba(214,190,140,.88)";g.lineWidth=R*.3;g.stroke();g.restore()};
+if(k==8){const q=g.createRadialGradient(c,c,R*.9,c,c,R*1.5);q.addColorStop(0,"rgba(255,170,50,.6)");q.addColorStop(1,"rgba(255,140,30,0)");g.fillStyle=q;g.fillRect(0,0,S,S)}
+if(ring)rr(1);
+g.save();g.beginPath();g.arc(c,c,R,0,7);g.clip();g.drawImage(t,sx||110,0,256,256,c-R,c-R,D,D);
+const q=g.createRadialGradient(c-R*.4,c-R*.4,R*.1,c,c,R*1.05),e=k==8?.4:.9;q.addColorStop(0,"rgba(0,0,0,0)");q.addColorStop(.5,"rgba(0,0,0,"+e*.15+")");q.addColorStop(1,"rgba(0,0,8,"+e+")");g.fillStyle=q;g.fillRect(c-R,c-R,D,D);g.restore();
+if(ATM[k]){g.beginPath();g.arc(c,c,R,0,7);g.strokeStyle="rgba("+ATM[k]+",.45)";g.lineWidth=S*.014;g.stroke()}
+if(ring)rr(0)}
+const T3={},TILT=[0,.05,.41,.44,.05,.47,1.5,.49,.13,.03,.3,.3,.2],DIST=[4.2,4.2,4.2,4.2,4.2,7,4.3,4.2,4.2,4.2,4.5,8.5,4.2],SPD=[.002,-.0008,.004,.004,.008,.007,.005,.005,.0015,.0008,.004,.004,.003],RM=matchMedia("(prefers-reduced-motion:reduce)").matches;
+let R3,SC,CM,LT,W,M3,cur=2,run=0,ing=0,GLok=0;
+function size(){const w=$("#pv3").clientWidth;if(R3&&w){R3.setSize(w,w);R3.render(SC,CM)}}
+function init3(){try{if(!window.THREE)throw 0;R3=new THREE.WebGLRenderer({antialias:true,alpha:true});R3.outputEncoding=THREE.sRGBEncoding;R3.shadowMap.enabled=true;R3.shadowMap.type=THREE.PCFSoftShadowMap;R3.setPixelRatio(Math.min(devicePixelRatio||1,2));$("#pv3").appendChild(R3.domElement);SC=new THREE.Scene();CM=new THREE.PerspectiveCamera(32,1,.1,100);LT=new THREE.DirectionalLight(0xffffff,1.5);LT.position.set(-4,2,3.5);LT.castShadow=true;LT.shadow.mapSize.set(1024,1024);LT.shadow.bias=-.0005;SC.add(LT,new THREE.AmbientLight(0x2a3a66,.4));W=new THREE.Group();SC.add(W);size();new ResizeObserver(size).observe($("#pv3"));return 1}catch(e){return 0}}
+function glow(col,sc,st){const c=document.createElement("canvas");c.width=c.height=128;const g=c.getContext("2d"),k=g.createRadialGradient(64,64,0,64,64,64);st.forEach(s=>k.addColorStop(s[0],"rgba("+col+","+s[1]+")"));g.fillStyle=k;g.fillRect(0,0,128,128);const s=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(c),transparent:true,blending:THREE.AdditiveBlending,depthWrite:false}));s.scale.set(sc,sc,1);s.position.z=-1.2;return s}
+function build(k){W.clear();W.position.set(k==11?-.6:0,0,0);const OB=new THREE.Group();let t=T3[k];if(!t){t=T3[k]=new THREE.CanvasTexture(tex(k));t.encoding=THREE.sRGBEncoding;t.wrapS=THREE.RepeatWrapping;t.anisotropy=4}
+let ge;if(k==10||k==11){ge=new THREE.IcosahedronGeometry(k==11?.75:1,4);const p=ge.attributes.position;for(let i=0;i<p.count;i++){const x=p.getX(i),y=p.getY(i),z=p.getZ(i),d=1+.2*Math.sin(x*2.3+1.1)*Math.sin(y*2.9+.4)+.1*Math.sin(z*4.1+x*3)+.05*Math.sin(x*9+y*7+z*5);p.setXYZ(i,x*d*1.12,y*d*.88,z*d)}ge.computeVertexNormals()}else ge=new THREE.SphereGeometry(1,72,48);
+const m=new THREE.Mesh(ge,k==8?new THREE.MeshBasicMaterial({map:t}):new THREE.MeshStandardMaterial({map:t,roughness:1,metalness:0}));m.castShadow=true;if(k==11)m.position.x=-1;OB.add(m);M3=m;
+if(k==5){const rg=new THREE.RingGeometry(1.32,2.4,128),pp=rg.attributes.position,uv=rg.attributes.uv,v=new THREE.Vector3();for(let i=0;i<pp.count;i++){v.fromBufferAttribute(pp,i);uv.setXY(i,(v.length()-1.32)/1.08,.5)}
+const rc=document.createElement("canvas");rc.width=256;rc.height=8;const g=rc.getContext("2d");for(let x=0;x<256;x++){let a=x<28?.25:x<110?.9:x<128?.08:x<226?.72:0;a*=.7+.3*hs(x,9);g.fillStyle="rgba("+(205+hs(x,2)*30|0)+","+(180+hs(x,5)*30|0)+",135,"+a+")";g.fillRect(x,0,1,8)}
+const rt=new THREE.CanvasTexture(rc);rt.encoding=THREE.sRGBEncoding;const rm=new THREE.Mesh(rg,new THREE.MeshStandardMaterial({map:rt,transparent:true,side:THREE.DoubleSide,roughness:1,depthWrite:false}));rm.rotation.x=-Math.PI/2;rm.receiveShadow=true;OB.add(rm)}
+if(k==11){const n=900,ps=new Float32Array(n*3);for(let i=0;i<n;i++){const q=Math.pow(Math.random(),1.5),r=(.05+q*.8)*Math.random(),a=Math.random()*6.28;ps[i*3]=-1+.4+q*3.2;ps[i*3+1]=Math.cos(a)*r;ps[i*3+2]=Math.sin(a)*r}const pg=new THREE.BufferGeometry();pg.setAttribute("position",new THREE.BufferAttribute(ps,3));W.add(new THREE.Points(pg,new THREE.PointsMaterial({color:0xbfe3ff,size:.05,transparent:true,opacity:.55,blending:THREE.AdditiveBlending,depthWrite:false})))}
+if(ATM[k])W.add(glow(ATM[k],k==5?3.2:3.5,[[0,.55],[.7,.5],[.78,.4],[.9,.12],[1,0]]));
+if(k==8)W.add(glow("255,160,40",8,[[0,1],[.31,.95],[.45,.5],[.7,.12],[1,0]]));
+OB.rotation.set(k==5?.38:.22,0,TILT[k]);W.add(OB);CM.position.z=DIST[k];CM.lookAt(0,0,0);R3.render(SC,CM)}
+function go(){if(ing||!GLok)return;ing=1;(function f(){if(!run){ing=0;return}requestAnimationFrame(f);if(!RM&&M3)M3.rotation.y+=SPD[cur];R3.render(SC,CM)})()}
+GLok=init3();
+if(!GLok){const c=document.createElement("canvas");c.width=c.height=720;c.id="pvf";c.style.width="100%";$("#pv3").appendChild(c)}
+function showP(i){cur=i;const p=PL[i],e=EX[i];document.querySelectorAll(".pl").forEach((b,j)=>b.classList.toggle("on",i==j));
+const b=document.querySelector('.pl[data-p="'+i+'"]'),s=$("#ss");b&&s.scrollTo({left:b.offsetLeft-s.clientWidth/2+b.offsetWidth/2,behavior:"smooth"});
+$("#pdt").innerHTML=`<span class="ey">${KIND[i]}</span><h3 class="pn">${p[0]}</h3><p class="pd">${p[7]}</p><div class="st6">${[["Distance",p[3]],["Diameter",p[4]],["Temperature",p[5]],["Atmosphere",p[6]],["Rotation",e[0]],["Orbit",e[1]]].map(x=>`<div class="sx"><small>${x[0]}</small><b>${x[1]}</b></div>`).join("")}</div><h4>Interesting facts</h4><ul>${h(e[2],f=>`<li>${f}</li>`)}</ul><h4>Missions</h4><p style="margin:0;color:var(--mut)">${p[8]}</p>`;
+if(GLok)build(i);else draw($("#pvf"),i,.8);
+const v=$(".pvw");v.classList.remove("fx");void v.offsetWidth;v.classList.add("fx")}
+$("#ss").innerHTML=h(PL,(p,i)=>`<button class="pl" data-p="${i}" aria-label="${p[0]}"><canvas width="160" height="160"></canvas>${p[0]}</button>`);
+document.querySelectorAll(".pl").forEach(b=>b.onclick=()=>showP(+b.dataset.p));
+$("#sp").onclick=()=>showP((cur+PL.length-1)%PL.length);$("#sn").onclick=()=>showP((cur+1)%PL.length);
+showP(2);
+document.querySelectorAll(".pl canvas").forEach((c,i)=>setTimeout(()=>draw(c,i,.58),150*i+100));
+new IntersectionObserver(en=>{run=en[0].isIntersecting?1:0;go()},{rootMargin:"120px"}).observe($("#solar"));
+function tlr(id,box,D){$(id).innerHTML=h(D,(t,i)=>`<button data-t="${i}">${t[0]}</button>`);const s=i=>{document.querySelectorAll(id+" button").forEach((b,j)=>b.classList.toggle("on",i==j));$(box).innerHTML=`<h3 style="margin:0 0 6px">${D[i][0]}: ${D[i][1]}</h3><p style="margin:0;color:var(--mut)">${D[i][2]}</p>`};document.querySelectorAll(id+" button").forEach(b=>b.onclick=()=>s(+b.dataset.t));s(0)}
+tlr("#tl","#tli",TL);tlr("#ctl","#cti",CT);
+const M=$("#modal");
+function open(k,i){let x,t,b;const f=(l,v)=>`<h4>${l}</h4><p>${v}</p>`;
+if(k=="inv"){x=INV[i];t=`<span class="tag">${x[2]}</span>`;b=h(INL,(l,j)=>f(l,x[3+j]))}
+else if(k=="mis"){x=MIS[i];t=`<span class="tag s${x[3]}">${SN[x[3]]}</span><span class="tag">${x[2]}</span>`;b=h(ML,(l,j)=>f(l,x[4+j]))}
+else if(k=="roc"){x=ROC[i];t=`<span class="tag">${x[2]}</span>`;b=f("Purpose",x[3])+f("Capability",x[4])+f("Achievements",x[5])}
+else{x=SCI[i];t=`<span class="tag">${x[2]}</span>`;b=f("About",x[3])}
+$("#mb").innerHTML=`${t}<h2 style="margin:8px 0">${x[0]}</h2>${b}<p style="margin-top:18px"><button class="btn" id="cl">Close</button> <a class="btn l" target="_blank" rel="noopener" href="https://www.isro.gov.in/">ISRO source</a></p>`;
+M.classList.add("on");$("#cl").onclick=()=>M.classList.remove("on")}
+document.querySelectorAll(".card[data-k]").forEach(c=>c.onclick=()=>open(c.dataset.k,+c.dataset.i));
+M.onclick=e=>{if(e.target==M)M.classList.remove("on")};
+const S=$("#srch");$("#sb").onclick=()=>{S.classList.add("on");$("#sq").focus()};S.onclick=e=>{if(e.target==S)S.classList.remove("on")};
+$("#sq").oninput=e=>{const q=e.target.value.toLowerCase().trim();if(!q){$("#sr").innerHTML="";return}
+const r=[...INV.map((a,i)=>["inv",i,a[0],"Technology"]),...MIS.map((a,i)=>["mis",i,a[0],"Mission"]),...ROC.map((a,i)=>["roc",i,a[0],"Rocket"]),...SCI.map((a,i)=>["sci",i,a[0],"Scientist"]),...PL.map((a,i)=>["pl",i,a[0],"Solar System"])].filter(a=>a[2].toLowerCase().includes(q));
+$("#sr").innerHTML=r.length?r.map(a=>`<button data-k="${a[0]}" data-i="${a[1]}"><b>${a[2]}</b> <small>${a[3]}</small></button>`).join(""):"<p>No matches.</p>";
+document.querySelectorAll("#sr button").forEach(b=>b.onclick=()=>{S.classList.remove("on");const k=b.dataset.k,i=+b.dataset.i;if(k=="pl"){showP(i);location.hash="#solar"}else open(k,i)})};
+$("#burger").onclick=()=>$("#links").classList.toggle("open");document.querySelectorAll("#links a").forEach(a=>a.onclick=()=>$("#links").classList.remove("open"));
+$("#th").onclick=()=>{const d=document.documentElement,dk=getComputedStyle(d).getPropertyValue("--bg").trim()=="#081230";d.dataset.theme=dk?"light":"dark"};
+$("#stars").innerHTML=Array.from({length:50},()=>`<i style="left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${Math.random()*3}s"></i>`).join("");
+let qi=0,sc=0,ans=false;
+function qr(){const z=$("#qz");if(qi>=Q.length){z.innerHTML=`<h3>Your score: ${sc} / ${Q.length}</h3><p>${sc>=6?"Excellent! You're a space expert.":sc>=4?"Good job. Keep exploring.":"Keep learning, then try again."}</p><button class="btn" id="rs">Restart quiz</button>`;$("#rs").onclick=()=>{qi=0;sc=0;qr()};return}
+ans=false;const q=Q[qi];z.innerHTML=`<p class="note">Question ${qi+1} of ${Q.length} · Score ${sc}</p><h3>${q[0]}</h3>${h(q[1],(o,j)=>`<button class="qo" data-j="${j}">${o}</button>`)}<p id="fb" style="margin:10px 0"></p>`;
+document.querySelectorAll(".qo").forEach(b=>b.onclick=()=>{if(ans)return;ans=true;const j=+b.dataset.j,ok=j==q[2];if(ok)sc++;b.classList.add(ok?"ok":"no");if(!ok)document.querySelectorAll(".qo")[q[2]].classList.add("ok");$("#fb").innerHTML=(ok?"Correct! ":"Not quite. The right answer is highlighted. ")+`<button class="btn" id="nx" style="margin-left:8px">${qi==Q.length-1?"See results":"Next"}</button>`;$("#nx").onclick=()=>{qi++;qr()}})}
+qr();
+/* ===== Card artwork: generated, emoji-free. PHOTO maps a card title to a real image (URL or data URI); it replaces the artwork only if it loads. ===== */
+const PHOTO={};
+/* ===== Drop-in assets =====
+   Upload an image named after a card (any folder, any common format) and it appears automatically.
+   Name rule: card title, lowercase, letters/numbers only. "Memory Foam.JPG", "memory-foam.png", "memory_foam.webp" all match.
+   Discovery: GitHub Pages builds assets-manifest.json (Jekyll) listing every image in the repo.
+   Fallback (local preview / other hosts): tries ./ and ./assets/ with the hyphenated name. */
+const slug=s=>String(s).toLowerCase().replace(/&amp;|&/g,"and").replace(/[^a-z0-9]+/g,""),
+ASSETS={},enc=p=>p.split("/").map(encodeURIComponent).join("/"),
+READY=fetch("assets-manifest.json",{cache:"no-cache"}).then(r=>r.ok?r.json():[]).catch(()=>[]).then(l=>{(Array.isArray(l)?l:[]).forEach(p=>{const k=slug(p.split("/").pop().replace(/\.[^.]+$/,"")),d=p.split("/").length;if(!ASSETS[k]||d<ASSETS[k].d)ASSETS[k]={p,d}})});
+function probe(n){const base=String(n).toLowerCase().replace(/&amp;|&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,""),u=[];["assets/",""].forEach(f=>["jpg","png","webp"].forEach(x=>u.push(f+base+"."+x)));
+return u.reduce((pr,x)=>pr.then(h=>h||new Promise(r=>{const i=new Image();i.onload=()=>r(x);i.onerror=()=>r(null);i.src=x})),Promise.resolve(null))}
+const MISS={};
+function photoFor(n){if(PHOTO[n])return Promise.resolve(PHOTO[n]);return READY.then(()=>{const a=ASSETS[slug(n)];if(a)return enc(a.p);if(Object.keys(ASSETS).length)return null;return MISS[n]||(MISS[n]=probe(n))})}
+const AW=480,AH=270,star=(x,y)=>{const h=hs(x*1.7,y*2.3);return h>.9985?(h-.9985)/.0015*150+100:0};
+const sky=(x,y,b)=>{const s=star(x,y)+(b||0);return[s,s,s+6]};
+function pix(g,f){const im=g.createImageData(AW,AH),d=im.data;for(let y=0;y<AH;y++)for(let x=0;x<AW;x++){const c=f(x/AW,y/AH,x,y),o=(y*AW+x)*4;d[o]=c[0];d[o+1]=c[1];d[o+2]=c[2];d[o+3]=255}g.putImageData(im,0,0)}
+function orb(g,k,cx,cy,r,lx){const t=tex(k),l=lx==null?.4:lx;g.save();g.beginPath();g.arc(cx,cy,r,0,7);g.clip();g.drawImage(t,110,0,256,256,cx-r,cy-r,2*r,2*r);const q=g.createRadialGradient(cx-r*l,cy-r*l,r*.1,cx,cy,r*1.05);q.addColorStop(0,"rgba(0,0,0,0)");q.addColorStop(.5,"rgba(0,0,0,.15)");q.addColorStop(1,"rgba(0,0,8,.92)");g.fillStyle=q;g.fillRect(cx-r,cy-r,2*r,2*r);g.restore();if(k==2){g.beginPath();g.arc(cx,cy,r,0,7);g.strokeStyle="rgba(120,180,255,.5)";g.lineWidth=Math.max(1.5,r*.03);g.stroke()}}
+const gs=(g,a,b)=>{const k=g.createLinearGradient(0,0,0,AH);k.addColorStop(0,a);k.addColorStop(1,b);g.fillStyle=k;g.fillRect(0,0,AW,AH)};
+function sb(g,t){if(t==3){g.beginPath();for(let i=0;i<12;i++){const a=i*Math.PI/6;g.lineTo(Math.cos(a)*22,Math.sin(a)*22)}g.closePath();const k=g.createLinearGradient(-22,-22,22,22);k.addColorStop(0,"#3d5fb8");k.addColorStop(1,"#14224a");g.fillStyle=k;g.fill();g.strokeStyle="#d4b24c";g.lineWidth=2;g.stroke();return}
+if(t==4){g.fillStyle="#e6e8ee";g.beginPath();g.moveTo(-40,-7);g.lineTo(-8,-18);g.lineTo(-8,18);g.lineTo(-40,7);g.closePath();g.fill();g.fillStyle="#c4c8d0";g.fillRect(-8,-14,40,28);g.fillStyle="#233a7a";g.fillRect(2,-44,26,28);g.fillRect(2,16,26,28);return}
+if(t==5){[-1,1].forEach(s=>{g.save();g.translate(s*26,0);g.fillStyle="#b9a15a";g.fillRect(-14,-9,28,18);g.fillStyle="#2a4a9a";g.fillRect(-10,-26,20,14);g.fillRect(-10,12,20,14);g.restore()});g.fillStyle="#fff";g.fillRect(-2,-4,4,8);return}
+g.fillStyle="#2a4a9a";if(t==1)g.fillRect(8,-5,70,10);else{g.fillRect(-52,-5,38,10);g.fillRect(14,-5,38,10)}g.fillStyle="#b9a15a";g.fillRect(-14,-10,28,20);if(t==1||t==2){g.fillStyle="#dde2ea";g.beginPath();g.ellipse(0,-20,t==2?18:10,t==2?6:4,0,0,7);g.fill()}}
+const es=(ex,sx,sy,ro,t,ext)=>g=>{pix(g,(u,v,x,y)=>sky(x,y));orb(g,ex[0],ex[1],ex[2],ex[3],ex[4]);ext&&ext(g);g.save();g.translate(sx,sy);g.rotate(ro);sb(g,t);g.restore()};
+const rk=o=>g=>{gs(g,o.s[0],o.s[1]);const r=rnd(o.w+3),bw=o.bw||11;for(let i=0;i<80;i++){g.fillStyle="rgba(255,235,220,"+(.04+r()*.07)+")";g.beginPath();g.arc(r()*AW,AH*.55+r()*AH*.3,10+r()*34,0,7);g.fill()}g.fillStyle="#1a1410";g.fillRect(0,AH*.9,AW,AH*.1);const w=o.w,t=o.t,x0=240-w/2;let k=g.createLinearGradient(0,190,0,AH);k.addColorStop(0,"rgba(255,250,220,1)");k.addColorStop(.4,"rgba(255,170,50,.85)");k.addColorStop(1,"rgba(255,90,20,0)");g.fillStyle=k;g.beginPath();g.moveTo(x0,190);g.lineTo(x0+w,190);g.lineTo(240,AH);g.fill();for(let i=1;i<=(o.b||0);i++)[-1,1].forEach(s=>{const cx=240+s*(w/2+bw/2+(i-1)*bw+1);g.fillStyle="#cfd3dc";g.fillRect(cx-bw/2,t+80,bw,190-t-80);g.beginPath();g.moveTo(cx-bw/2,t+80);g.quadraticCurveTo(cx,t+60,cx+bw/2,t+80);g.fill()});g.fillStyle=o.c||"#e8eaf0";g.fillRect(x0,t+34,w,190-t-34);g.beginPath();g.moveTo(x0,t+34);g.quadraticCurveTo(240,t-10,x0+w,t+34);g.fill();g.fillStyle=o.bc;g.fillRect(x0,t+80,w,34);g.fillStyle="rgba(0,0,0,.25)";g.fillRect(240+w/6,t+34,w/3,190-t-34)};
+const lunar=ext=>g=>{pix(g,(u,v,x,y)=>{const hz=.7+Math.sin(u*3)*.012;if(v>hz){const t=(55+fbm(u,v,7,12)*120)*(.55+(v-hz)*1.6);return[t,t,t*.97]}return sky(x,y,3)});orb(g,2,380,60,28);ext&&ext(g)};
+const AS={
+pslv:rk({s:["#0b1230","#f08a4a"],w:28,t:10,b:2,bw:7,bc:"#e8a33c"}),
+gslv:rk({s:["#14122e","#d86a6a"],w:34,t:0,b:1,bw:12,bc:"#d8641c"}),
+lvm3:rk({s:["#0a1a36","#f0b05a"],w:40,t:-10,b:1,bw:18,bc:"#2f6f4f"}),
+slv:rk({s:["#0b1230","#e87a4a"],w:18,t:50,bc:"#c0392b"}),
+aslv:rk({s:["#101a3a","#e89a5a"],w:20,t:42,b:1,bw:8,bc:"#2b6cb0"}),
+sslv:rk({s:["#10142e","#7aa0e0"],w:22,t:56,bc:"#2b6cb0"}),
+cryo:g=>{pix(g,(u,v)=>[8+v*6,10+v*8,20+v*14]);const r=rnd(9);let k=g.createLinearGradient(195,0,285,0);k.addColorStop(0,"#5a6070");k.addColorStop(.45,"#e0e4ec");k.addColorStop(1,"#3c4150");g.fillStyle=k;g.fillRect(225,0,30,36);g.beginPath();g.moveTo(222,34);g.lineTo(258,34);g.lineTo(288,152);g.lineTo(192,152);g.closePath();g.fill();g.strokeStyle="rgba(0,0,0,.3)";g.lineWidth=1.5;for(let i=1;i<6;i++){const y=34+i*20,h=(y-34)/118;g.beginPath();g.moveTo(222-30*h,y);g.lineTo(258+30*h,y);g.stroke()}k=g.createLinearGradient(0,152,0,AH);k.addColorStop(0,"rgba(220,240,255,1)");k.addColorStop(.4,"rgba(110,170,255,.8)");k.addColorStop(1,"rgba(40,80,255,0)");g.fillStyle=k;g.beginPath();g.moveTo(194,152);g.lineTo(286,152);g.lineTo(240,AH);g.fill();for(let i=0;i<60;i++){g.fillStyle="rgba(235,245,255,"+(.2+r()*.5)+")";g.beginPath();g.arc(228+r()*30,r()*30,1+r()*2,0,7);g.fill()}},
+navic:g=>{pix(g,(u,v,x,y)=>sky(x,y));orb(g,2,240,135,80,.4);g.strokeStyle="rgba(255,255,255,.35)";g.lineWidth=1.5;g.setLineDash([5,5]);[[150,.3],[200,-.5]].forEach(p=>{g.save();g.translate(240,135);g.rotate(p[1]);g.scale(1,.35);g.beginPath();g.arc(0,0,p[0],0,7);g.stroke();g.restore()});g.setLineDash([]);[[110,70,.4],[380,90,-.3],[340,215,.2],[120,200,-.2]].forEach(p=>{g.strokeStyle="rgba(120,220,255,.35)";g.lineWidth=1;g.beginPath();g.moveTo(p[0],p[1]);g.lineTo(240,135);g.stroke();g.save();g.translate(p[0],p[1]);g.rotate(p[2]);g.scale(.7,.7);sb(g,0);g.restore()})},
+irs:es([2,170,170,120,.4],300,70,-.3,0),
+insat:es([2,AW/2,AH+260,330,.15],240,90,-.1,2),
+cartosat:es([2,330,200,150,.3],130,80,.4,1),
+resource:es([2,150,230,170,.4],330,80,-.4,0),
+ocean:es([2,AW/2,AH+200,280,.3],150,100,.2,1),
+gsat:es([2,100,AH+120,200,.2],310,110,-.15,2),
+eo:g=>{pix(g,(u,v,x,y)=>sky(x,y));orb(g,2,240,135,125,.45)},
+arya:es([2,360,300,200,.3],200,100,.3,3),
+rohini:es([2,120,AH+150,230,.2],330,90,.3,0),
+spadex:es([2,AW/2,AH+260,330,.15],240,100,-.05,5),
+gagan:es([2,AW/2,AH+250,320,.2],230,100,-.18,4),
+nisar:es([2,330,190,160,.3],140,80,-.25,1,g=>{g.fillStyle="rgba(80,220,255,.22)";g.beginPath();g.moveTo(140,85);g.lineTo(215,200);g.lineTo(345,150);g.closePath();g.fill()}),
+c1:es([9,AW/2,AH+240,330,.3],150,90,.2,1),
+c2:es([9,100,320,240,.5],300,100,.3,0,g=>orb(g,2,400,50,24)),
+c3:lunar(g=>{g.save();g.translate(200,200);g.strokeStyle="#9a9fa8";g.lineWidth=3;g.beginPath();g.moveTo(-22,-6);g.lineTo(-42,14);g.moveTo(22,-6);g.lineTo(42,14);g.moveTo(0,-6);g.lineTo(0,14);g.stroke();g.fillStyle="#c9a23a";g.fillRect(-26,-36,52,30);g.fillStyle="#233a7a";g.fillRect(-26,-42,52,6);g.fillStyle="#2b2f38";g.fillRect(-8,-6,16,8);g.fillStyle="#d9dce2";g.fillRect(-18,-30,10,10);g.restore();g.fillStyle="#d8dade";g.fillRect(290,212,22,10);g.fillStyle="#17181c";[294,308].forEach(x=>{g.beginPath();g.arc(x,225,5,0,7);g.fill()})}),
+mom:es([3,340,150,110,.4],150,100,.2,1),
+aditya:g=>{pix(g,(u,v,x,y)=>sky(x,y));const k=g.createRadialGradient(330,135,70,330,135,200);k.addColorStop(0,"rgba(255,170,60,.6)");k.addColorStop(1,"rgba(255,120,20,0)");g.fillStyle=k;g.fillRect(0,0,AW,AH);orb(g,8,330,135,80,0);g.save();g.translate(130,150);g.scale(.8,.8);sb(g,0);g.restore()},
+astrosat:g=>{pix(g,(u,v,x,y)=>sky(x,y));const r=rnd(11);g.save();g.translate(240,135);g.rotate(-.5);g.scale(1.6,.9);for(let arm=0;arm<2;arm++)for(let i=0;i<3500;i++){const t=r()*6.2,p=10+t*15+(r()+r()-1)*9,a=t*1.05+arm*Math.PI+(r()+r()-1)*.18,k=Math.min(1,p/110);g.fillStyle="rgba("+(255-k*105|0)+","+(225-k*45|0)+","+(170+k*85|0)+","+(.25+.35*r())+")";g.fillRect(Math.cos(a)*p,Math.sin(a)*p,1.3,1.3)}const k=g.createRadialGradient(0,0,0,0,0,40);k.addColorStop(0,"rgba(255,240,200,.95)");k.addColorStop(1,"rgba(255,200,120,0)");g.fillStyle=k;g.beginPath();g.arc(0,0,40,0,7);g.fill();g.restore()},
+xpo:g=>{pix(g,(u,v,x,y)=>sky(x,y));g.save();g.translate(240,135);g.rotate(-.12);const ds=()=>{g.save();g.scale(1,.28);const k=g.createRadialGradient(0,0,48,0,0,170);k.addColorStop(0,"rgba(255,245,210,0)");k.addColorStop(.08,"rgba(255,245,210,.95)");k.addColorStop(.3,"rgba(255,200,110,.95)");k.addColorStop(.6,"rgba(255,110,20,.6)");k.addColorStop(1,"rgba(120,30,0,0)");g.fillStyle=k;g.beginPath();g.arc(0,0,170,0,7);g.fill();g.restore()};ds();g.fillStyle="#000";g.beginPath();g.arc(0,0,46,0,7);g.fill();g.strokeStyle="rgba(255,210,140,.9)";g.lineWidth=2.5;g.beginPath();g.arc(0,0,48,0,7);g.stroke();g.strokeStyle="rgba(255,170,70,.75)";g.lineWidth=9;g.shadowColor="rgba(255,150,50,.9)";g.shadowBlur=14;g.beginPath();g.arc(0,-4,58,Math.PI*1.08,Math.PI*1.92);g.stroke();g.shadowBlur=0;g.save();g.beginPath();g.rect(-240,0,480,150);g.clip();ds();g.restore();g.restore()},
+rlv:g=>{gs(g,"#16203f","#f0a060");g.fillStyle="#2a2d34";g.fillRect(0,215,AW,55);g.strokeStyle="rgba(255,255,255,.6)";g.lineWidth=2;g.setLineDash([22,18]);g.beginPath();g.moveTo(0,245);g.lineTo(AW,245);g.stroke();g.setLineDash([]);g.save();g.translate(240,170);g.fillStyle="#e8eaf0";g.beginPath();g.moveTo(-100,18);g.quadraticCurveTo(-70,0,-30,0);g.lineTo(75,2);g.lineTo(92,18);g.lineTo(75,32);g.lineTo(-30,34);g.quadraticCurveTo(-70,34,-100,18);g.fill();g.fillStyle="#2b2f38";g.beginPath();g.moveTo(-100,18);g.quadraticCurveTo(-92,8,-82,8);g.lineTo(-82,28);g.quadraticCurveTo(-92,28,-100,18);g.fill();g.fillStyle="#cfd3dc";g.beginPath();g.moveTo(-10,30);g.lineTo(70,30);g.lineTo(88,52);g.lineTo(20,40);g.closePath();g.fill();g.fillStyle="#d8dce4";g.beginPath();g.moveTo(52,2);g.lineTo(76,2);g.lineTo(84,-30);g.lineTo(64,-30);g.closePath();g.fill();g.fillStyle="#2b2f38";g.fillRect(-6,10,18,8);g.fillStyle="#1a1a1a";g.beginPath();g.arc(-60,40,6,0,7);g.arc(30,48,6,0,7);g.fill();g.restore()},
+disaster:g=>pix(g,(u,v)=>{const dx=(u-.5)*1.78,dy=v-.5,r=Math.hypot(dx,dy),a=Math.atan2(dy,dx)+r*9,arm=Math.sin(a*2)*.5+.5;let d=Math.max(0,1-r*2.2)*(.4+.6*arm)*(.6+fbm(u*3,v*3,4,5));if(r<.04)d*=r/.04;return mx(mx([8,40,100],[20,90,150],fbm(u,v,3,4)),[245,248,255],Math.min(1,d*1.4))}),
+weather:g=>{pix(g,(u,v,x,y)=>sky(x,y));orb(g,2,250,320,240,.2);const k=g.createRadialGradient(400,60,0,400,60,110);k.addColorStop(0,"rgba(255,240,200,.7)");k.addColorStop(1,"rgba(255,240,200,0)");g.fillStyle=k;g.fillRect(0,0,AW,AH)},
+tele:g=>{gs(g,"#0b1230","#2a3a6a");g.fillStyle="#120f14";g.fillRect(0,236,AW,34);g.fillStyle="#8d93a1";g.fillRect(142,160,12,80);g.save();g.translate(148,150);g.rotate(-.7);g.save();g.scale(.45,1);const k=g.createRadialGradient(0,0,5,0,0,85);k.addColorStop(0,"#fff");k.addColorStop(.8,"#cfd4de");k.addColorStop(1,"#7f8798");g.fillStyle=k;g.beginPath();g.arc(0,0,85,0,7);g.fill();g.restore();g.strokeStyle="#9aa1b0";g.lineWidth=3;g.beginPath();g.moveTo(0,0);g.lineTo(70,0);g.stroke();g.restore();g.strokeStyle="rgba(120,220,255,.6)";g.lineWidth=2;[40,70,100].forEach(r=>{g.beginPath();g.arc(190,120,r,-1.2,-.4);g.stroke()});g.fillStyle="#ffcf5a";g.fillRect(380,222,40,16);g.fillStyle="#8a5a3a";g.beginPath();g.moveTo(374,222);g.lineTo(400,200);g.lineTo(426,222);g.fill()}};
+const aio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const c=e.target;aio.unobserve(c);setTimeout(()=>{const f=AS[c.dataset.a];try{f&&f(c.getContext("2d"))}catch(_){}photoFor(c.dataset.n).then(p=>{if(!p)return;const im=new Image(),bd=c.parentNode.querySelector(".ib2");im.alt=c.dataset.n;im.width=480;im.height=270;im.decoding="async";im.onload=()=>{bd&&bd.remove();c.replaceWith(im)};im.src=p})},0)}),{rootMargin:"300px"});
+document.querySelectorAll("canvas.ac").forEach(c=>aio.observe(c));
+if(/[?&]assets\b/.test(location.search)){READY.then(()=>{const L=[...new Set([...document.querySelectorAll("canvas.ac")].map(c=>c.dataset.n).concat([...document.querySelectorAll(".card .im img")].map(i=>i.alt)))],d=document.createElement("div");d.style.cssText="position:fixed;z-index:99;right:12px;bottom:12px;left:12px;max-width:420px;margin-left:auto;max-height:60vh;overflow:auto;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:14px;font:13px/1.5 system-ui;box-shadow:0 10px 40px #0006";const nm=n=>n.toLowerCase().replace(/&amp;|&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");d.innerHTML="<b>Image checker</b> ("+Object.keys(ASSETS).length+" images found in repo)<br>"+L.map(n=>(ASSETS[slug(n)]?"✓ ":"○ ")+n.replace(/&amp;/g,"&")+" → <code>"+nm(n)+".jpg</code>").join("<br>");document.body.appendChild(d)})}
+</script></body></html>
